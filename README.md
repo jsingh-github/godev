@@ -1,7 +1,7 @@
 
   # GravityOneWebsite
 
-  This is a code bundle for GravityOneWebsite. The original project is available at https://www.figma.com/design/VICx3wK8jpXmyET9vIWLAO/GravityOneWebsite.
+  This is a code bundle for GravityOneWebsite. 
 
   ## Running the code
 
